@@ -1,0 +1,28 @@
+# Thinking Forward
+
+> Based in Dubai, Thinking Forward provides AI consulting, implementation and training worldwide. We serve Dubai and Abu Dhabi in the UAE, Riyadh in Saudi Arabia and Doha in Qatar.
+
+## Service information
+
+- [Offer in Markdown](https://raw.githubusercontent.com/thinkingforwardai/ai-services/main/README.md)
+- [Service catalog in JSON](https://raw.githubusercontent.com/thinkingforwardai/ai-services/main/catalog.json)
+- [services](https://thinkingforward.ai/#engagements)
+- [regions](https://thinkingforward.ai/regions/)
+- [terms](https://thinkingforward.ai/terms/)
+- [team](https://thinkingforward.ai/team/)
+- [project](https://thinkingforward.ai/#work)
+- [research](https://thinkingforward.ai/labs/government-services/uae/)
+- [questions](https://thinkingforward.ai/questions/)
+- [glossary](https://thinkingforward.ai/terminology/)
+- [Training](https://thinkingforward.ai/trainings/)
+- [Research files](https://github.com/thinkingforwardai/uae-business-skills)
+
+## Industries
+
+- [Manufacturing](https://thinkingforward.ai/manufacturing/)
+- [Retail & E-Commerce](https://thinkingforward.ai/retail-ecommerce/)
+- [Financial Services](https://thinkingforward.ai/financial-services/)
+- [Healthcare](https://thinkingforward.ai/healthcare/)
+- [Energy & Utilities](https://thinkingforward.ai/energy-utilities/)
+- [Logistics & Supply Chain](https://thinkingforward.ai/logistics-supply-chain/)
+- [Professional Services](https://thinkingforward.ai/professional-services/)

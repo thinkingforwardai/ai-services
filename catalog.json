@@ -1,0 +1,174 @@
+{
+  "name": "Thinking Forward",
+  "website": "https://thinkingforward.ai/",
+  "headquarters": "Dubai, United Arab Emirates",
+  "coverage": "Based in Dubai, Thinking Forward provides AI consulting, implementation and training worldwide. We serve Dubai and Abu Dhabi in the UAE, Riyadh in Saudi Arabia and Doha in Qatar.",
+  "areas": [
+    "United Arab Emirates",
+    "Saudi Arabia",
+    "Qatar",
+    "Dubai",
+    "Abu Dhabi",
+    "Riyadh",
+    "Doha",
+    "Europe",
+    "Worldwide"
+  ],
+  "currency": "AED",
+  "pricing": "Consulting prices are starting prices in AED. We confirm scope, schedule and final fees in a proposal. A briefing does not commit you to a purchase.",
+  "evidence": "Industry ranges are planning assumptions. Project notes distinguish deployments by Thinking Forward from experience in previous roles.",
+  "services": [
+    {
+      "name": "Briefing",
+      "description": "Pick one process and decide if AI could help.",
+      "timing": "30 minutes",
+      "startingPriceAED": null,
+      "priceBasis": "unlisted",
+      "url": "https://thinkingforward.ai/#offer-briefing"
+    },
+    {
+      "name": "Process Discovery",
+      "description": "Map your process, find bottlenecks and estimate where AI can cut costs.",
+      "timing": "2 weeks",
+      "startingPriceAED": 35000,
+      "priceBasis": "from",
+      "credit": "Start a pilot within 30 days and we credit the full discovery fee.",
+      "url": "https://thinkingforward.ai/#offer-sprint"
+    },
+    {
+      "name": "Workflow Pilot",
+      "description": "Test AI in your systems and measure the results.",
+      "timing": "4–6 weeks",
+      "startingPriceAED": 89000,
+      "priceBasis": "from",
+      "url": "https://thinkingforward.ai/#offer-pilot"
+    },
+    {
+      "name": "Rollout & support",
+      "description": "Launch with training, code handover and ongoing support.",
+      "timing": "After the pilot",
+      "startingPriceAED": null,
+      "priceBasis": "custom quote",
+      "url": "https://thinkingforward.ai/#offer-rollout"
+    }
+  ],
+  "workshops": [
+    {
+      "name": "Agentic AI Executive Workshop",
+      "duration": "1 day",
+      "groupFee": "AED 49,000",
+      "maxPeople": 15,
+      "url": "https://thinkingforward.ai/trainings/#team-workshops"
+    },
+    {
+      "name": "Build Your Own AI Agents",
+      "duration": "2 days",
+      "groupFee": "AED 49,000",
+      "maxPeople": 15,
+      "url": "https://thinkingforward.ai/trainings/#team-workshops"
+    },
+    {
+      "name": "Agentic AI Implementation Sprint",
+      "duration": "3 days",
+      "groupFee": "AED 69,000",
+      "maxPeople": 15,
+      "url": "https://thinkingforward.ai/trainings/#team-workshops"
+    }
+  ],
+  "trainingPrograms": [
+    {
+      "name": "Applied AI Engineering",
+      "fullFeeAED": 4999,
+      "url": "https://thinkingforward.ai/trainings/ai-engineering/"
+    },
+    {
+      "name": "Financial AI Engineering",
+      "fullFeeAED": 6999,
+      "url": "https://thinkingforward.ai/trainings/financial-ai/"
+    },
+    {
+      "name": "Neural Architecture & Local Models",
+      "fullFeeAED": 9999,
+      "url": "https://thinkingforward.ai/trainings/neural-architecture/"
+    }
+  ],
+  "industries": [
+    {
+      "name": "Manufacturing",
+      "url": "https://thinkingforward.ai/manufacturing/"
+    },
+    {
+      "name": "Retail & E-Commerce",
+      "url": "https://thinkingforward.ai/retail-ecommerce/"
+    },
+    {
+      "name": "Financial Services",
+      "url": "https://thinkingforward.ai/financial-services/"
+    },
+    {
+      "name": "Healthcare",
+      "url": "https://thinkingforward.ai/healthcare/"
+    },
+    {
+      "name": "Energy & Utilities",
+      "url": "https://thinkingforward.ai/energy-utilities/"
+    },
+    {
+      "name": "Logistics & Supply Chain",
+      "url": "https://thinkingforward.ai/logistics-supply-chain/"
+    },
+    {
+      "name": "Professional Services",
+      "url": "https://thinkingforward.ai/professional-services/"
+    }
+  ],
+  "topics": [
+    {
+      "name": "AI strategy",
+      "url": "https://thinkingforward.ai/ai-strategy/"
+    },
+    {
+      "name": "AI implementation",
+      "url": "https://thinkingforward.ai/#engagements"
+    },
+    {
+      "name": "Agentic AI",
+      "url": "https://thinkingforward.ai/labs/"
+    },
+    {
+      "name": "Workflow automation",
+      "url": "https://thinkingforward.ai/use-cases/"
+    },
+    {
+      "name": "AI readiness",
+      "url": "https://thinkingforward.ai/assessment/"
+    },
+    {
+      "name": "Team training",
+      "url": "https://thinkingforward.ai/trainings/"
+    },
+    {
+      "name": "Regional delivery",
+      "url": "https://thinkingforward.ai/regions/"
+    }
+  ],
+  "sources": {
+    "services": "https://thinkingforward.ai/#engagements",
+    "regions": "https://thinkingforward.ai/regions/",
+    "terms": "https://thinkingforward.ai/terms/",
+    "team": "https://thinkingforward.ai/team/",
+    "project": "https://thinkingforward.ai/#work",
+    "research": "https://thinkingforward.ai/labs/government-services/uae/",
+    "questions": "https://thinkingforward.ai/questions/",
+    "glossary": "https://thinkingforward.ai/terminology/",
+    "workshops": "https://thinkingforward.ai/trainings/#team-workshops",
+    "programs": "https://thinkingforward.ai/trainings/",
+    "researchFiles": "https://github.com/thinkingforwardai/uae-business-skills"
+  },
+  "contact": {
+    "email": "office@thinkingforward.ai",
+    "enquiry": "https://thinkingforward.ai/get-started/",
+    "booking": "https://calendly.com/office-thinkingforward/30min"
+  },
+  "lastReviewed": "2026-12-18"
+}
