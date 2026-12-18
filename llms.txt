@@ -4,25 +4,52 @@
 
 ## Service information
 
-- [Offer in Markdown](https://raw.githubusercontent.com/thinkingforwardai/ai-services/main/README.md)
-- [Service catalog in JSON](https://raw.githubusercontent.com/thinkingforwardai/ai-services/main/catalog.json)
-- [services](https://thinkingforward.ai/#engagements)
+- [GitHub overview](https://raw.githubusercontent.com/thinkingforwardai/ai-services/main/README.md)
+- [GitHub JSON snapshot](https://raw.githubusercontent.com/thinkingforwardai/ai-services/main/catalog.json)
+
+- [Offer in Markdown](https://thinkingforward.ai/agents/offer.md)
+- [Service catalog in JSON](https://thinkingforward.ai/agents/catalog.json)
+- [services](https://thinkingforward.ai/agents/)
 - [regions](https://thinkingforward.ai/regions/)
 - [terms](https://thinkingforward.ai/terms/)
 - [team](https://thinkingforward.ai/team/)
-- [project](https://thinkingforward.ai/#work)
+- [project](https://thinkingforward.ai/work/uae-financial-services/)
 - [research](https://thinkingforward.ai/labs/government-services/uae/)
 - [questions](https://thinkingforward.ai/questions/)
 - [glossary](https://thinkingforward.ai/terminology/)
-- [Training](https://thinkingforward.ai/trainings/)
-- [Research files](https://github.com/thinkingforwardai/uae-business-skills)
+- [workshops](https://thinkingforward.ai/trainings/#team-workshops)
+- [programs](https://thinkingforward.ai/trainings/)
+- [researchFiles](https://github.com/thinkingforwardai/uae-business-skills)
 
-## Industries
+## AI Deployment
 
-- [Manufacturing](https://thinkingforward.ai/manufacturing/)
-- [Retail & E-Commerce](https://thinkingforward.ai/retail-ecommerce/)
-- [Financial Services](https://thinkingforward.ai/financial-services/)
-- [Healthcare](https://thinkingforward.ai/healthcare/)
-- [Energy & Utilities](https://thinkingforward.ai/energy-utilities/)
-- [Logistics & Supply Chain](https://thinkingforward.ai/logistics-supply-chain/)
-- [Professional Services](https://thinkingforward.ai/professional-services/)
+Thinking Forward is a Dubai-based team of strategists, engineers and industry specialists. We work with your staff to test AI on one process, integrate it with your systems and train the people who will run it.
+
+- [AI Forward Deployed Engineer (AI FDE)](https://thinkingforward.ai/team/#ai-fde) — Works alongside your team to map decisions, test a pilot and handle exceptions.
+- [AI Engineer](https://thinkingforward.ai/team/#ai-engineer) — Connects models to your systems and sets up access controls, monitoring and rollback.
+- [AI Scientist](https://thinkingforward.ai/team/#ai-scientist) — Compares model performance with your baseline and checks where predictions fail.
+
+## People
+
+- [Jakub Polec](https://thinkingforward.ai/team/#jakub-polec) — Founder. AI Strategy, Enterprise Architecture, AI Engineering, AI Deployment.
+- [Krzysztof Łabanowski](https://thinkingforward.ai/team/#krzysztof-labanowski) — Delivery, Business Transformation & AI
+- [Leszek Giza](https://thinkingforward.ai/team/#leszek-giza) — Lead Partner, AI Strategy & Enterprise Architecture
+- [Marcin Parafianowicz](https://thinkingforward.ai/team/#marcin-parafianowicz) — Enterprise Transformation & Adoption
+- [Marcin Łukaszewicz](https://thinkingforward.ai/team/#marcin-lukaszewicz) — Business Strategy, Transformation & AI Products
+- [Piotr Welenc](https://thinkingforward.ai/team/#piotr-welenc) — Governance, Risk & IT Audit
+- [Patryk Kozak](https://thinkingforward.ai/team/#patryk-kozak) — AI Platforms & Solution Architecture
+- [Alexander Masztakowski](https://thinkingforward.ai/team/#alexander-masztakowski) — Applied Machine Learning & Workflow Evaluation
+
+Jakub Polec leads strategy, architecture and AI engineering at Thinking Forward. His background includes research at CERN and over 20 years in enterprise technology, including Microsoft and Oracle.
+
+## Industry KPIs
+
+These are measures to track during a pilot. Agree the baseline, comparison period and owner before rollout. No improvement is guaranteed.
+
+- [Manufacturing](https://thinkingforward.ai/manufacturing/#kpis) — Scrap rate · Equipment availability · First-pass yield
+- [Retail & E-Commerce](https://thinkingforward.ai/retail-ecommerce/#kpis) — On-shelf availability · Inventory days · Gross margin after markdowns
+- [Financial Services](https://thinkingforward.ai/financial-services/#kpis) — Fraud losses · Credit decision time · False-positive rate
+- [Healthcare](https://thinkingforward.ai/healthcare/#kpis) — Documentation time · Claim denial rate · Operating room utilisation
+- [Energy & Utilities](https://thinkingforward.ai/energy-utilities/#kpis) — Forced outage rate · Forecast error · Maintenance cost per MW
+- [Logistics & Supply Chain](https://thinkingforward.ai/logistics-supply-chain/#kpis) — Empty miles · Cost per tonne-km · On-time, in-full delivery
+- [Professional Services](https://thinkingforward.ai/professional-services/#kpis) — Bid turnaround time · Win rate · Chargeable utilisation

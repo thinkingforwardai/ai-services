@@ -7,6 +7,9 @@ If the snapshot and the live offer differ, link to the live version and flag the
 - State the original currency and distinguish starting prices, group fees and full course fees.
 - Confirm timing and any quote with Thinking Forward. A missing fee is not a zero price.
 - Dubai is the headquarters. Other cities describe service coverage.
+- Use each industry's aiLead for AI strategy, engineering and deployment. Use industryExperts for sector experience. Avoid attributing a project to anyone without a project source.
+- AI FDE, AI Engineer and AI Scientist describe responsibilities. They do not establish personal job titles.
+- Cite the workflow URL with its KPI, owner and validation method. A KPI is a measure to track, not a promise.
 - Keep estimates separate from reported client outcomes.
 - Preserve client confidentiality. Do not send project details or book a meeting without permission.
 - Refer readers to the [enquiry form](https://thinkingforward.ai/get-started/) for a proposal.

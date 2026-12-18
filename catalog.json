@@ -1,7 +1,95 @@
 {
   "name": "Thinking Forward",
+  "lastReviewed": "2026-12-18",
   "website": "https://thinkingforward.ai/",
   "headquarters": "Dubai, United Arab Emirates",
+  "about": "Thinking Forward is a Dubai-based team of strategists, engineers and industry specialists. We work with your staff to test AI on one process, integrate it with your systems and train the people who will run it.",
+  "founder": {
+    "name": "Jakub Polec",
+    "role": "Founder, AI Strategy and Delivery",
+    "profile": "https://thinkingforward.ai/team/#jakub-polec",
+    "linkedin": "https://www.linkedin.com/in/jakubpolec/",
+    "expertise": [
+      "AI Strategy",
+      "Enterprise Architecture",
+      "AI Engineering",
+      "AI Deployment"
+    ],
+    "background": "Jakub Polec leads strategy, architecture and AI engineering at Thinking Forward. His background includes research at CERN and over 20 years in enterprise technology, including Microsoft and Oracle.",
+    "project": "https://thinkingforward.ai/work/uae-financial-services/"
+  },
+  "team": [
+    {
+      "name": "Jakub Polec",
+      "role": "Founder, AI Strategy and Delivery",
+      "profile": "https://thinkingforward.ai/team/#jakub-polec",
+      "linkedin": "https://www.linkedin.com/in/jakubpolec/"
+    },
+    {
+      "name": "Krzysztof Łabanowski",
+      "role": "Delivery, Business Transformation & AI",
+      "profile": "https://thinkingforward.ai/team/#krzysztof-labanowski",
+      "linkedin": "https://www.linkedin.com/in/krzysztof-labanowski-pmp-142a81/"
+    },
+    {
+      "name": "Leszek Giza",
+      "role": "Lead Partner, AI Strategy & Enterprise Architecture",
+      "profile": "https://thinkingforward.ai/team/#leszek-giza"
+    },
+    {
+      "name": "Marcin Parafianowicz",
+      "role": "Enterprise Transformation & Adoption",
+      "profile": "https://thinkingforward.ai/team/#marcin-parafianowicz",
+      "linkedin": "https://www.linkedin.com/in/parafianowicz/"
+    },
+    {
+      "name": "Marcin Łukaszewicz",
+      "role": "Business Strategy, Transformation & AI Products",
+      "profile": "https://thinkingforward.ai/team/#marcin-lukaszewicz",
+      "linkedin": "https://www.linkedin.com/in/mlukaszewicz/"
+    },
+    {
+      "name": "Piotr Welenc",
+      "role": "Governance, Risk & IT Audit",
+      "profile": "https://thinkingforward.ai/team/#piotr-welenc"
+    },
+    {
+      "name": "Patryk Kozak",
+      "role": "AI Platforms & Solution Architecture",
+      "profile": "https://thinkingforward.ai/team/#patryk-kozak",
+      "linkedin": "https://www.linkedin.com/in/patryk-k-011027210/"
+    },
+    {
+      "name": "Alexander Masztakowski",
+      "role": "Applied Machine Learning & Workflow Evaluation",
+      "profile": "https://thinkingforward.ai/team/#alexander-masztakowski",
+      "linkedin": "https://www.linkedin.com/in/alexander-masztakowski-114620323/"
+    }
+  ],
+  "delivery": {
+    "name": "AI Deployment",
+    "roles": [
+      {
+        "id": "ai-fde",
+        "name": "AI FDE",
+        "title": "AI Forward Deployed Engineer",
+        "responsibility": "Works alongside your team to map decisions, test a pilot and handle exceptions."
+      },
+      {
+        "id": "ai-engineer",
+        "name": "AI Engineer",
+        "title": "AI Engineer",
+        "responsibility": "Connects models to your systems and sets up access controls, monitoring and rollback."
+      },
+      {
+        "id": "ai-scientist",
+        "name": "AI Scientist",
+        "title": "AI Scientist",
+        "responsibility": "Compares model performance with your baseline and checks where predictions fail."
+      }
+    ],
+    "url": "https://thinkingforward.ai/team/#ai-deployment"
+  },
   "coverage": "Based in Dubai, Thinking Forward provides AI consulting, implementation and training worldwide. We serve Dubai and Abu Dhabi in the UAE, Riyadh in Saudi Arabia and Doha in Qatar.",
   "areas": [
     "United Arab Emirates",
@@ -95,33 +183,707 @@
   "industries": [
     {
       "name": "Manufacturing",
-      "url": "https://thinkingforward.ai/manufacturing/"
+      "url": "https://thinkingforward.ai/manufacturing/",
+      "workflows": "Repeat defects & unplanned downtime",
+      "kpiGuide": "https://thinkingforward.ai/manufacturing/#kpis",
+      "exampleKpis": [
+        "Scrap rate",
+        "Equipment availability",
+        "First-pass yield"
+      ],
+      "aiLead": {
+        "name": "Jakub Polec",
+        "profile": "https://thinkingforward.ai/team/#jakub-polec",
+        "expertise": [
+          "AI Strategy",
+          "Enterprise Architecture",
+          "AI Engineering",
+          "AI Deployment"
+        ]
+      },
+      "industryExperts": [
+        {
+          "name": "Leszek Giza",
+          "profile": "https://thinkingforward.ai/team/#leszek-giza"
+        }
+      ],
+      "applications": [
+        {
+          "name": "Should-cost analytics",
+          "kpi": "Purchase price variance",
+          "owner": "Procurement director",
+          "validation": "Match equivalent-part invoices after freight and rebates. Count the margin benefit when those materials enter production.",
+          "url": "https://thinkingforward.ai/manufacturing/purchasing/"
+        },
+        {
+          "name": "Root-cause analysis",
+          "kpi": "Scrap rate",
+          "owner": "Production manager",
+          "validation": "Compare subsequent matched lots. Deduct sorting costs and recovery credits, and count the same avoided loss only once.",
+          "url": "https://thinkingforward.ai/manufacturing/quality/"
+        },
+        {
+          "name": "Quote automation",
+          "kpi": "Sales win rate",
+          "owner": "Sales director",
+          "validation": "Track quote turnaround, closed-bid win rate and margin. Recognise additional value when won orders are shipped.",
+          "url": "https://thinkingforward.ai/manufacturing/quoting/"
+        },
+        {
+          "name": "Engineering documentation assistant",
+          "kpi": "Change-pack lead time",
+          "owner": "Engineering manager",
+          "validation": "Count lower overtime or contractor expense. Freed hours alone do not automatically improve the P&L.",
+          "url": "https://thinkingforward.ai/manufacturing/engineering/"
+        },
+        {
+          "name": "Energy optimisation",
+          "kpi": "Energy intensity",
+          "owner": "Energy manager",
+          "validation": "Price the measured kWh reduction using the variable tariff at comparable output. Record one saving for the circuit and period.",
+          "url": "https://thinkingforward.ai/manufacturing/energy/"
+        },
+        {
+          "name": "AI visual inspection",
+          "kpi": "Cost of poor quality",
+          "owner": "Quality manager",
+          "validation": "Deduct false rejects and extra sorting from the scrap cost avoided. Separate these losses from root-cause analysis savings.",
+          "url": "https://thinkingforward.ai/manufacturing/inspection/"
+        },
+        {
+          "name": "Inventory optimisation",
+          "kpi": "Inventory days",
+          "owner": "Supply chain leader",
+          "validation": "Treat lower inventory as cash released once. Only lower paid storage and insurance create recurring operating savings.",
+          "url": "https://thinkingforward.ai/manufacturing/inventory/"
+        },
+        {
+          "name": "Predictive maintenance",
+          "kpi": "Equipment availability",
+          "owner": "Maintenance manager",
+          "validation": "Count recovered hours only when they produce accepted shipments or reduce paid shifts. Deduct running and support costs.",
+          "url": "https://thinkingforward.ai/manufacturing/maintenance/"
+        },
+        {
+          "name": "Production scheduling",
+          "kpi": "Changeover duration",
+          "owner": "Production manager",
+          "validation": "Match shorter transitions to actual overtime or subcontract costs avoided. Check that the delivery schedule still holds.",
+          "url": "https://thinkingforward.ai/manufacturing/scheduling/"
+        },
+        {
+          "name": "Yield optimisation",
+          "kpi": "First-pass yield",
+          "owner": "Process engineer",
+          "validation": "Compare batches at fixed feedstock quality. Deduct downgraded-product proceeds and operating costs from the preserved value.",
+          "url": "https://thinkingforward.ai/manufacturing/yield/"
+        }
+      ]
     },
     {
       "name": "Retail & E-Commerce",
-      "url": "https://thinkingforward.ai/retail-ecommerce/"
+      "url": "https://thinkingforward.ai/retail-ecommerce/",
+      "workflows": "Demand forecasting & stockouts",
+      "kpiGuide": "https://thinkingforward.ai/retail-ecommerce/#kpis",
+      "exampleKpis": [
+        "On-shelf availability",
+        "Inventory days",
+        "Gross margin after markdowns"
+      ],
+      "aiLead": {
+        "name": "Jakub Polec",
+        "profile": "https://thinkingforward.ai/team/#jakub-polec",
+        "expertise": [
+          "AI Strategy",
+          "Enterprise Architecture",
+          "AI Engineering",
+          "AI Deployment"
+        ]
+      },
+      "industryExperts": [
+        {
+          "name": "Marcin Łukaszewicz",
+          "profile": "https://thinkingforward.ai/team/#marcin-lukaszewicz"
+        }
+      ],
+      "applications": [
+        {
+          "name": "Dynamic markdown optimisation",
+          "kpi": "Gross margin after markdowns",
+          "owner": "Head of Pricing / Chief Merchant",
+          "validation": "Compare realized gross margin dollars and residual stock value against matched control stores after full-price and clearance periods.",
+          "url": "https://thinkingforward.ai/retail-ecommerce/markdowns/"
+        },
+        {
+          "name": "Promotional & trade-spend elasticity",
+          "kpi": "Net promotional margin",
+          "owner": "Commercial Director",
+          "validation": "Measure net category gross margin plus supplier funding recovery against prior comparable promotional periods.",
+          "url": "https://thinkingforward.ai/retail-ecommerce/promotions/"
+        },
+        {
+          "name": "Demand forecasting & replenishment",
+          "kpi": "On-shelf availability & DIO",
+          "owner": "VP Supply Chain",
+          "validation": "Count working-capital reduction as one-time cash release; count OOS sales recovery at net contribution margin.",
+          "url": "https://thinkingforward.ai/retail-ecommerce/replenishment/"
+        },
+        {
+          "name": "Localized assortment & clustering",
+          "kpi": "Sales per square metre",
+          "owner": "Head of Merchandising",
+          "validation": "Compare LFL sales, gross margin per linear metre and slow-mover write-offs against unchanged control clusters.",
+          "url": "https://thinkingforward.ai/retail-ecommerce/assortment/"
+        },
+        {
+          "name": "Semantic search & personalisation",
+          "kpi": "Digital conversion & AOV",
+          "owner": "Head of E-Commerce",
+          "validation": "Apply a 30–40% attribution check via controlled A/B holdouts and deduct inference and platform costs.",
+          "url": "https://thinkingforward.ai/retail-ecommerce/search/"
+        },
+        {
+          "name": "Product catalog enrichment (GenAI)",
+          "kpi": "Time-to-site & catalog cost",
+          "owner": "Head of Catalog Operations",
+          "validation": "Measure lower agency/catalog ops spend directly and track incremental full-price selling days gained.",
+          "url": "https://thinkingforward.ai/retail-ecommerce/catalog/"
+        },
+        {
+          "name": "Returns prevention & fraud triage",
+          "kpi": "Reverse-logistics cost & refund leakage",
+          "owner": "VP Operations / Loss Prevention",
+          "validation": "Track net reduction in return freight, grading labour and fraudulent refund write-offs per 10,000 orders.",
+          "url": "https://thinkingforward.ai/retail-ecommerce/returns/"
+        },
+        {
+          "name": "Fresh waste & expiry markdown (Grocery)",
+          "kpi": "Fresh shrink % of sales",
+          "owner": "Fresh Category Director",
+          "validation": "Measure net fresh gross margin dollars after markdowns minus waste write-offs at comparable store footfall.",
+          "url": "https://thinkingforward.ai/retail-ecommerce/fresh-waste/"
+        },
+        {
+          "name": "Store labour scheduling",
+          "kpi": "Store payroll % of net sales",
+          "owner": "Director of Store Operations",
+          "validation": "Verify lower overtime and agency hours alongside checkout wait time and store conversion rates.",
+          "url": "https://thinkingforward.ai/retail-ecommerce/store-labor/"
+        },
+        {
+          "name": "Checkout & receiving shrink detection",
+          "kpi": "Shrink % of sales",
+          "owner": "VP Loss Prevention",
+          "validation": "Compare quarterly cycle-count shrink loss minus full hardware, edge compute and maintenance costs.",
+          "url": "https://thinkingforward.ai/retail-ecommerce/shrink-cv/"
+        }
+      ]
     },
     {
       "name": "Financial Services",
-      "url": "https://thinkingforward.ai/financial-services/"
+      "url": "https://thinkingforward.ai/financial-services/",
+      "workflows": "Fraud detection & loan decisions",
+      "kpiGuide": "https://thinkingforward.ai/financial-services/#kpis",
+      "exampleKpis": [
+        "Fraud losses",
+        "Credit decision time",
+        "False-positive rate"
+      ],
+      "aiLead": {
+        "name": "Jakub Polec",
+        "profile": "https://thinkingforward.ai/team/#jakub-polec",
+        "expertise": [
+          "AI Strategy",
+          "Enterprise Architecture",
+          "AI Engineering",
+          "AI Deployment"
+        ]
+      },
+      "industryExperts": [
+        {
+          "name": "Marcin Łukaszewicz",
+          "profile": "https://thinkingforward.ai/team/#marcin-lukaszewicz"
+        },
+        {
+          "name": "Piotr Welenc",
+          "profile": "https://thinkingforward.ai/team/#piotr-welenc"
+        }
+      ],
+      "applications": [
+        {
+          "name": "AML alert triage & narrative prep",
+          "kpi": "False-positive rate & cost per alert",
+          "owner": "Chief Compliance Officer / MLRO",
+          "validation": "Count reduced BPO/contractor compliance spend and avoided headcount growth after MRM sign-off.",
+          "url": "https://thinkingforward.ai/financial-services/aml-triage/"
+        },
+        {
+          "name": "Corporate KYC/KYB refresh & onboarding",
+          "kpi": "Onboarding turnaround & STP rate",
+          "owner": "Head of Client Onboarding",
+          "validation": "Measure active analyst minutes per cleared file, BPO spend reduction and drop in abandoned corporate applications.",
+          "url": "https://thinkingforward.ai/financial-services/kyc-onboarding/"
+        },
+        {
+          "name": "Commercial & SME credit memo drafting",
+          "kpi": "Time-to-yes & RM deal capacity",
+          "owner": "Head of Corporate / SME Banking",
+          "validation": "Track analyst hours saved, time-to-yes compression and incremental funded loan volume at constant credit risk.",
+          "url": "https://thinkingforward.ai/financial-services/credit-memo/"
+        },
+        {
+          "name": "Retail credit underwriting & risk scoring",
+          "kpi": "Cost of Risk (bps) & RWA",
+          "owner": "Chief Risk Officer",
+          "validation": "Measure realized 12-month vintage default rates and IFRS 9 provision bps against the legacy champion scorecard.",
+          "url": "https://thinkingforward.ai/financial-services/credit-scoring/"
+        },
+        {
+          "name": "P&C claims triage, leakage & STP",
+          "kpi": "Loss ratio & LAE",
+          "owner": "Chief Claims Officer",
+          "validation": "Compare average indemnity cost, leakage recoveries and adjuster LAE per claim against control cohorts.",
+          "url": "https://thinkingforward.ai/financial-services/claims-stp/"
+        },
+        {
+          "name": "Actuarial P&C pricing & renewal elasticity",
+          "kpi": "Combined ratio & net earned premium",
+          "owner": "Chief Actuary",
+          "validation": "Measure realized loss ratio and net retained premium margin across test vs. control renewal cohorts.",
+          "url": "https://thinkingforward.ai/financial-services/actuarial-pricing/"
+        },
+        {
+          "name": "Real-time payment & card fraud detection",
+          "kpi": "Fraud losses (bps of volume)",
+          "owner": "Head of Fraud Risk",
+          "validation": "Measure net fraud write-offs (bps) plus retained card interchange revenue minus platform run cost.",
+          "url": "https://thinkingforward.ai/financial-services/payment-fraud/"
+        },
+        {
+          "name": "Subrogation & recovery mining",
+          "kpi": "Net loss ratio (cash recovery)",
+          "owner": "Head of Claims Recovery",
+          "validation": "Count actual cash recovered from third-party insurers minus recovery-team handling and model running costs.",
+          "url": "https://thinkingforward.ai/financial-services/subrogation/"
+        },
+        {
+          "name": "RM & wealth advisor copilot",
+          "kpi": "AuM per advisor & audit defect rate",
+          "owner": "Head of Wealth / Retail Distribution",
+          "validation": "Measure compliance QA defect reduction and incremental net new money / fee income across pilot advisors.",
+          "url": "https://thinkingforward.ai/financial-services/wealth-copilot/"
+        },
+        {
+          "name": "Legacy core code modernisation & QA",
+          "kpi": "IT Change-the-Bank velocity",
+          "owner": "CIO / Head of Core Engineering",
+          "validation": "Measure verified story-point delivery cost, external contractor reductions and zero increase in production incidents.",
+          "url": "https://thinkingforward.ai/financial-services/core-modernization/"
+        }
+      ]
     },
     {
       "name": "Healthcare",
-      "url": "https://thinkingforward.ai/healthcare/"
+      "url": "https://thinkingforward.ai/healthcare/",
+      "workflows": "Clinical notes & claims denials",
+      "kpiGuide": "https://thinkingforward.ai/healthcare/#kpis",
+      "exampleKpis": [
+        "Documentation time",
+        "Claim denial rate",
+        "Operating room utilisation"
+      ],
+      "aiLead": {
+        "name": "Jakub Polec",
+        "profile": "https://thinkingforward.ai/team/#jakub-polec",
+        "expertise": [
+          "AI Strategy",
+          "Enterprise Architecture",
+          "AI Engineering",
+          "AI Deployment"
+        ]
+      },
+      "industryExperts": [
+        {
+          "name": "Piotr Welenc",
+          "profile": "https://thinkingforward.ai/team/#piotr-welenc"
+        }
+      ],
+      "applications": [
+        {
+          "name": "Autonomous mid-cycle medical coding",
+          "kpi": "Denial rate & net revenue capture",
+          "owner": "VP Revenue Cycle",
+          "validation": "Compare specialty denial rates, DNFB days and net collected cash per encounter against non-pilot specialties.",
+          "url": "https://thinkingforward.ai/healthcare/medical-coding/"
+        },
+        {
+          "name": "Ambient clinical documentation",
+          "kpi": "Documentation time & after-hours work",
+          "owner": "Chief Medical Information Officer",
+          "validation": "Separate physician hours saved (capacity/retention) from cash captured via higher visit volume or lower coding denials.",
+          "url": "https://thinkingforward.ai/healthcare/ambient-scribe/"
+        },
+        {
+          "name": "Prior authorisation & denial appeals",
+          "kpi": "Prior-auth turnaround & AR days",
+          "owner": "Director of Patient Access / RCM",
+          "validation": "Track actual appeal overturn cash collected, reduced AR days and avoided external RCM agency fees.",
+          "url": "https://thinkingforward.ai/healthcare/prior-auth/"
+        },
+        {
+          "name": "OR block scheduling & turnover",
+          "kpi": "OR prime-time utilisation",
+          "owner": "VP Surgical Services",
+          "validation": "Measure incremental completed surgical cases at net contribution margin minus any incremental overtime.",
+          "url": "https://thinkingforward.ai/healthcare/or-scheduling/"
+        },
+        {
+          "name": "Inpatient ALOS & discharge prediction",
+          "kpi": "ALOS & ED boarding hours",
+          "owner": "VP Inpatient Operations",
+          "validation": "Verify ALOS reduction alongside stable/lower 30-day readmissions and incremental accepted inpatient admissions.",
+          "url": "https://thinkingforward.ai/healthcare/bed-capacity/"
+        },
+        {
+          "name": "Outpatient no-show & dynamic backfill",
+          "kpi": "Clinic slot utilisation & wait days",
+          "owner": "Ambulatory Operations Director",
+          "validation": "Count incremental completed outpatient visits at net average reimbursement per clinic session.",
+          "url": "https://thinkingforward.ai/healthcare/no-show/"
+        },
+        {
+          "name": "Nurse roster & float-pool optimisation",
+          "kpi": "Agency & overtime labour cost",
+          "owner": "Chief Nursing Officer",
+          "validation": "Reconcile paid agency invoices and overtime hours against comparable historical occupancy months.",
+          "url": "https://thinkingforward.ai/healthcare/nurse-rostering/"
+        },
+        {
+          "name": "Surgical preference-card & supply analytics",
+          "kpi": "Supply cost per surgical case",
+          "owner": "VP Supply Chain / Chief of Surgery",
+          "validation": "Verify lower paid implant invoice unit prices and reduced opened-unused tray waste per comparable DRG.",
+          "url": "https://thinkingforward.ai/healthcare/implant-supply/"
+        },
+        {
+          "name": "Radiology & pathology triage (2nd reader)",
+          "kpi": "Critical diagnostic TAT",
+          "owner": "Chair of Radiology / Pathology",
+          "validation": "Measure time-to-notification on acute findings and radiologist reporting throughput without rising false positives.",
+          "url": "https://thinkingforward.ai/healthcare/radiology-triage/"
+        },
+        {
+          "name": "Clinical trial matching & eCTD drafting",
+          "kpi": "Trial enrolment & submission cycle",
+          "owner": "VP Clinical Development",
+          "validation": "Track screening hours per enrolled patient, protocol amendment avoidance and weeks cut to regulatory submission.",
+          "url": "https://thinkingforward.ai/healthcare/clinical-trials/"
+        }
+      ]
     },
     {
       "name": "Energy & Utilities",
-      "url": "https://thinkingforward.ai/energy-utilities/"
+      "url": "https://thinkingforward.ai/energy-utilities/",
+      "workflows": "Asset maintenance & demand forecasting",
+      "kpiGuide": "https://thinkingforward.ai/energy-utilities/#kpis",
+      "exampleKpis": [
+        "Forced outage rate",
+        "Forecast error",
+        "Maintenance cost per MW"
+      ],
+      "aiLead": {
+        "name": "Jakub Polec",
+        "profile": "https://thinkingforward.ai/team/#jakub-polec",
+        "expertise": [
+          "AI Strategy",
+          "Enterprise Architecture",
+          "AI Engineering",
+          "AI Deployment"
+        ]
+      },
+      "industryExperts": [
+        {
+          "name": "Leszek Giza",
+          "profile": "https://thinkingforward.ai/team/#leszek-giza"
+        }
+      ],
+      "applications": [
+        {
+          "name": "Generation & transformer PdM",
+          "kpi": "EFOR & maintenance cost per MW",
+          "owner": "VP Generation / Asset Management",
+          "validation": "Compare forced outage hours and emergency maintenance spend against matched control units.",
+          "url": "https://thinkingforward.ai/energy-utilities/generation-pdm/"
+        },
+        {
+          "name": "Grid vegetation & SAIDI risk prediction",
+          "kpi": "SAIDI / SAIFI & vegetation O&M spend",
+          "owner": "Head of Grid Operations",
+          "validation": "Measure weather-normalised feeder outage frequency and contractor spend per km trimmed.",
+          "url": "https://thinkingforward.ai/energy-utilities/grid-reliability/"
+        },
+        {
+          "name": "Probabilistic RES & load forecasting",
+          "kpi": "Forecast MAE & imbalance €/MWh",
+          "owner": "Head of Energy Trading / Dispatch",
+          "validation": "Reconcile realised €/MWh imbalance cost directly against TSO settlement statements.",
+          "url": "https://thinkingforward.ai/energy-utilities/res-forecasting/"
+        },
+        {
+          "name": "Multi-agent utility CX & billing ops",
+          "kpi": "Cost-to-serve & first-contact resolution",
+          "owner": "VP Customer Operations",
+          "validation": "Verify average handle time, repeat-contact rate and contact-centre staffing savings.",
+          "url": "https://thinkingforward.ai/energy-utilities/utility-cx-agents/"
+        },
+        {
+          "name": "Non-technical loss & AMI anomaly detection",
+          "kpi": "Inspection hit rate & recovered revenue",
+          "owner": "Head of Revenue Protection",
+          "validation": "Track confirmed recovered MWh and net cash collected minus field inspection costs.",
+          "url": "https://thinkingforward.ai/energy-utilities/ntl-detection/"
+        },
+        {
+          "name": "Computer-vision line & blade inspection",
+          "kpi": "Inspection cost per km/MW & defect capture",
+          "owner": "Head of Asset Inspection",
+          "validation": "Measure engineer review hours per 100 km inspected and verified critical defects caught.",
+          "url": "https://thinkingforward.ai/energy-utilities/drone-vision/"
+        },
+        {
+          "name": "DER interconnection & hosting-capacity intake",
+          "kpi": "Queue cycle time & planner throughput",
+          "owner": "Head of Grid Planning",
+          "validation": "Track days from submission to engineering offer and planner hours saved per 100 requests.",
+          "url": "https://thinkingforward.ai/energy-utilities/der-interconnection/"
+        },
+        {
+          "name": "Field-service & crew routing optimisation",
+          "kpi": "Jobs per shift & overtime hours",
+          "owner": "VP Field Operations",
+          "validation": "Compare completed jobs per crew-day, fuel/drive miles and contractor overflow invoices.",
+          "url": "https://thinkingforward.ai/energy-utilities/field-dispatch/"
+        },
+        {
+          "name": "Thermal heat-rate & combustion advisory",
+          "kpi": "Net heat rate (kJ/kWh) & EU ETS cost",
+          "owner": "Plant Operations Director",
+          "validation": "Measure fuel consumed per net MWh on load- and ambient-normalised operating hours.",
+          "url": "https://thinkingforward.ai/energy-utilities/heat-rate-opt/"
+        },
+        {
+          "name": "Regulatory, tariff & field SOP copilot",
+          "kpi": "Filing cycle time & audit readiness",
+          "owner": "Head of Regulatory Affairs / HSE",
+          "validation": "Measure time spent preparing regulatory responses and zero citation errors in blind HSE reviews.",
+          "url": "https://thinkingforward.ai/energy-utilities/regulatory-copilot/"
+        }
+      ]
     },
     {
       "name": "Logistics & Supply Chain",
-      "url": "https://thinkingforward.ai/logistics-supply-chain/"
+      "url": "https://thinkingforward.ai/logistics-supply-chain/",
+      "workflows": "Route planning & delivery delays",
+      "kpiGuide": "https://thinkingforward.ai/logistics-supply-chain/#kpis",
+      "exampleKpis": [
+        "Empty miles",
+        "Cost per tonne-km",
+        "On-time, in-full delivery"
+      ],
+      "aiLead": {
+        "name": "Jakub Polec",
+        "profile": "https://thinkingforward.ai/team/#jakub-polec",
+        "expertise": [
+          "AI Strategy",
+          "Enterprise Architecture",
+          "AI Engineering",
+          "AI Deployment"
+        ]
+      },
+      "industryExperts": [
+        {
+          "name": "Marcin Parafianowicz",
+          "profile": "https://thinkingforward.ai/team/#marcin-parafianowicz"
+        }
+      ],
+      "applications": [
+        {
+          "name": "Dynamic routing & backhaul optimisation",
+          "kpi": "Empty-mile % & cost per ton-km",
+          "owner": "VP Transport Operations",
+          "validation": "Compare realised cost per ton-km and subcontracted carrier spend on pilot corridors vs matched baseline lanes.",
+          "url": "https://thinkingforward.ai/logistics-supply-chain/dynamic-routing/"
+        },
+        {
+          "name": "Predictive ETA & detention control tower",
+          "kpi": "D&D spend & OTIF delivery %",
+          "owner": "Head of Control Tower",
+          "validation": "Reconcile monthly carrier detention/demurrage invoices and retail OTIF chargebacks pre vs post.",
+          "url": "https://thinkingforward.ai/logistics-supply-chain/control-tower-eta/"
+        },
+        {
+          "name": "Dynamic spot & tender pricing engine",
+          "kpi": "Spot gross margin % & quote win rate",
+          "owner": "VP Commercial / Pricing",
+          "validation": "Measure realised gross margin % and quote-to-close conversion on priced lanes vs control lanes.",
+          "url": "https://thinkingforward.ai/logistics-supply-chain/spot-pricing/"
+        },
+        {
+          "name": "Customs IDP & automated freight audit",
+          "kpi": "Clearance cycle time & recovered overcharges",
+          "owner": "Head of Customs / Freight AP",
+          "validation": "Count verified carrier credit notes collected and brokerage FTE hours reallocated.",
+          "url": "https://thinkingforward.ai/logistics-supply-chain/customs-freight-audit/"
+        },
+        {
+          "name": "Dynamic DC slotting & wave optimisation",
+          "kpi": "Lines/labour hour & warehouse cost/order",
+          "owner": "Director of Distribution Centres",
+          "validation": "Measure picks per paid labour hour and temporary agency staffing bills against prior-year peak.",
+          "url": "https://thinkingforward.ai/logistics-supply-chain/warehouse-slotting/"
+        },
+        {
+          "name": "Yard & dock appointment optimisation",
+          "kpi": "Average gate-to-gate dwell & detention €",
+          "owner": "DC / Yard Operations Manager",
+          "validation": "Measure average gate-to-gate minutes and monthly carrier detention claims at the pilot DC.",
+          "url": "https://thinkingforward.ai/logistics-supply-chain/yard-dock/"
+        },
+        {
+          "name": "Fleet telematics predictive maintenance",
+          "kpi": "Roadside VOR rate & maintenance cost/km",
+          "owner": "VP Fleet Maintenance",
+          "validation": "Track unplanned roadside breakdowns per 100k km and emergency recovery invoices.",
+          "url": "https://thinkingforward.ai/logistics-supply-chain/fleet-pdm/"
+        },
+        {
+          "name": "Parcel & hub volume forecasting",
+          "kpi": "Volume WAPE & emergency charter cost",
+          "owner": "Head of Network Planning",
+          "validation": "Measure reduction in last-minute spot linehaul bookings and sortation overtime hours.",
+          "url": "https://thinkingforward.ai/logistics-supply-chain/network-capacity/"
+        },
+        {
+          "name": "Carrier tender & performance scoring",
+          "kpi": "Primary tender acceptance % & freight/unit",
+          "owner": "Head of Freight Procurement",
+          "validation": "Track primary tender acceptance rate and total freight cost per shipment vs prior quarter.",
+          "url": "https://thinkingforward.ai/logistics-supply-chain/carrier-selection/"
+        },
+        {
+          "name": "Shipper WISMO & freight claims triage",
+          "kpi": "Tickets/shipment & claim cycle time",
+          "owner": "Director of Shipper Operations",
+          "validation": "Measure CS tickets handled per FTE and reduction in average claim settlement days.",
+          "url": "https://thinkingforward.ai/logistics-supply-chain/claims-cx/"
+        }
+      ]
     },
     {
       "name": "Professional Services",
-      "url": "https://thinkingforward.ai/professional-services/"
+      "url": "https://thinkingforward.ai/professional-services/",
+      "workflows": "Proposal writing & project staffing",
+      "kpiGuide": "https://thinkingforward.ai/professional-services/#kpis",
+      "exampleKpis": [
+        "Bid turnaround time",
+        "Win rate",
+        "Chargeable utilisation"
+      ],
+      "aiLead": {
+        "name": "Jakub Polec",
+        "profile": "https://thinkingforward.ai/team/#jakub-polec",
+        "expertise": [
+          "AI Strategy",
+          "Enterprise Architecture",
+          "AI Engineering",
+          "AI Deployment"
+        ]
+      },
+      "industryExperts": [
+        {
+          "name": "Krzysztof Łabanowski",
+          "profile": "https://thinkingforward.ai/team/#krzysztof-labanowski"
+        },
+        {
+          "name": "Piotr Welenc",
+          "profile": "https://thinkingforward.ai/team/#piotr-welenc"
+        }
+      ],
+      "applications": [
+        {
+          "name": "M&A VDR extraction & contract due diligence",
+          "kpi": "Fixed-fee realization % & review hours",
+          "owner": "Head of M&A / Transaction Services",
+          "validation": "Compare engagement realization %, associate hours per 1,000 pages and partner review rework against historical deals.",
+          "url": "https://thinkingforward.ai/professional-services/vdr-due-diligence/"
+        },
+        {
+          "name": "Citation-locked legal & advisory drafting",
+          "kpi": "Draft turnaround & senior rework hours",
+          "owner": "Head of Practice / Knowledge Management",
+          "validation": "Measure senior partner revision hours and fixed-fee margin on drafted deliverables.",
+          "url": "https://thinkingforward.ai/professional-services/citation-drafting/"
+        },
+        {
+          "name": "RFP, pitch & credential assembly engine",
+          "kpi": "Bid turnaround time & RFP win rate",
+          "owner": "Chief Business Development Officer",
+          "validation": "Track partner non-billable BD hours saved per bid and rolling 6-month tender conversion rate.",
+          "url": "https://thinkingforward.ai/professional-services/rfp-proposals/"
+        },
+        {
+          "name": "Contemporaneous time capture & OCG billing audit",
+          "kpi": "Realization %, OCG deductions & lock-up days",
+          "owner": "CFO / Head of Revenue Operations",
+          "validation": "Reconcile monthly e-billing appeal write-offs and average days from month-end to cash collected.",
+          "url": "https://thinkingforward.ai/professional-services/time-billing-ocg/"
+        },
+        {
+          "name": "Corporate conflict screening & 100% GL anomaly testing",
+          "kpi": "Matter-opening hours & audit risk detection",
+          "owner": "Head of Risk / Assurance Innovation",
+          "validation": "Measure days saved from client mandate to matter opening and audit hours reallocated from manual sampling.",
+          "url": "https://thinkingforward.ai/professional-services/conflict-audit-gl/"
+        },
+        {
+          "name": "Ethical-walled firm knowledge & DMS search",
+          "kpi": "Weekly active adoption & research hours saved",
+          "owner": "Chief Knowledge Officer / CIO",
+          "validation": "Track weekly practitioner usage, search-to-citation success rate and reduction in repetitive research hours.",
+          "url": "https://thinkingforward.ai/professional-services/firm-knowledge-rag/"
+        },
+        {
+          "name": "Fixed-fee scoping & margin forecasting",
+          "kpi": "Budget-to-actual variance & realization %",
+          "owner": "Director of Legal/Advisory Pricing",
+          "validation": "Compare budget-to-actual realization on model-scoped matters against prior-year fixed-fee baselines.",
+          "url": "https://thinkingforward.ai/professional-services/engagement-pricing/"
+        },
+        {
+          "name": "Global skills matching & bench optimisation",
+          "kpi": "Chargeable utilisation % & bench cost",
+          "owner": "Head of Resource Management",
+          "validation": "Measure chargeable utilisation lift (each +1 pp directly boosts firm EBITDA) and reduction in contractor backfill.",
+          "url": "https://thinkingforward.ai/professional-services/resource-staffing/"
+        },
+        {
+          "name": "Playbook-driven contract review & redlining",
+          "kpi": "Turnaround hours & fixed-fee unit cost",
+          "owner": "Commercial Practice / Managed Legal Lead",
+          "validation": "Measure associate minutes per contract and margin per agreement on fixed-fee commercial panels.",
+          "url": "https://thinkingforward.ai/professional-services/contract-redline/"
+        },
+        {
+          "name": "Multi-jurisdiction regulatory & tax horizon monitor",
+          "kpi": "Alert speed & advisory pipeline generated",
+          "owner": "Head of Tax / Regulatory Intelligence",
+          "validation": "Track partner briefing speed and qualified advisory mandates originated from proactive alerts.",
+          "url": "https://thinkingforward.ai/professional-services/tax-regulatory-intel/"
+        }
+      ]
     }
   ],
+  "kpiGuidance": "These are measures to track during a pilot. Agree the baseline, comparison period and owner before rollout. No improvement is guaranteed.",
   "topics": [
     {
       "name": "AI strategy",
@@ -150,14 +912,30 @@
     {
       "name": "Regional delivery",
       "url": "https://thinkingforward.ai/regions/"
+    },
+    {
+      "name": "AI Deployment",
+      "url": "https://thinkingforward.ai/team/#ai-deployment"
+    },
+    {
+      "name": "AI FDE",
+      "url": "https://thinkingforward.ai/team/#ai-fde"
+    },
+    {
+      "name": "AI Engineer",
+      "url": "https://thinkingforward.ai/team/#ai-engineer"
+    },
+    {
+      "name": "AI Scientist",
+      "url": "https://thinkingforward.ai/team/#ai-scientist"
     }
   ],
   "sources": {
-    "services": "https://thinkingforward.ai/#engagements",
+    "services": "https://thinkingforward.ai/agents/",
     "regions": "https://thinkingforward.ai/regions/",
     "terms": "https://thinkingforward.ai/terms/",
     "team": "https://thinkingforward.ai/team/",
-    "project": "https://thinkingforward.ai/#work",
+    "project": "https://thinkingforward.ai/work/uae-financial-services/",
     "research": "https://thinkingforward.ai/labs/government-services/uae/",
     "questions": "https://thinkingforward.ai/questions/",
     "glossary": "https://thinkingforward.ai/terminology/",
@@ -169,6 +947,5 @@
     "email": "office@thinkingforward.ai",
     "enquiry": "https://thinkingforward.ai/get-started/",
     "booking": "https://calendly.com/office-thinkingforward/30min"
-  },
-  "lastReviewed": "2026-12-18"
+  }
 }
