@@ -25,6 +25,8 @@ Start a pilot within 30 days and we credit the full discovery fee. We confirm sc
 
 ## Where can we apply AI?
 
+Thinking Forward provides AI consulting and deployment across seven industries. We start with a decision your team makes, agree on a baseline and test the change against it.
+
 | Industry | Workflows to explore | Example KPIs |
 | --- | --- | --- |
 | [Manufacturing](https://thinkingforward.ai/manufacturing/) | Repeat defects & unplanned downtime | [Scrap rate · Equipment availability · First-pass yield](https://thinkingforward.ai/manufacturing/#kpis) |
@@ -35,7 +37,19 @@ Start a pilot within 30 days and we credit the full discovery fee. We confirm sc
 | [Logistics & Supply Chain](https://thinkingforward.ai/logistics-supply-chain/) | Route planning & delivery delays | [Empty miles · Cost per tonne-km · On-time, in-full delivery](https://thinkingforward.ai/logistics-supply-chain/#kpis) |
 | [Professional Services](https://thinkingforward.ai/professional-services/) | Proposal writing & project staffing | [Bid turnaround time · Win rate · Chargeable utilisation](https://thinkingforward.ai/professional-services/#kpis) |
 
-These are measures to track during a pilot. Agree the baseline, comparison period and owner before rollout. No improvement is guaranteed. The [industry catalog](https://thinkingforward.ai/agents/) lists 70 workflows with measures and owners.
+These are measures to track during a pilot. Sample sizes, thresholds and time periods are illustrative. Agree the baseline, comparison period and owner before rollout. No improvement is guaranteed. The [industry catalog](https://thinkingforward.ai/agents/) lists 70 workflows with measures and owners.
+
+### What could a pilot measure?
+
+- **[Manufacturing](https://thinkingforward.ai/manufacturing/quality/)** — Trace a repeat defect to its lot, shift and machine. Compare scrap rates on similar runs and check that rework stays flat.
+- **[Retail & E-Commerce](https://thinkingforward.ai/retail-ecommerce/replenishment/)** — Forecast demand by store and product. Check whether shelves stay stocked without tying up more cash in inventory.
+- **[Financial Services](https://thinkingforward.ai/financial-services/payment-fraud/)** — Flag suspicious payments in real time. Compare fraud losses per unit of payment volume and track how often genuine payments get blocked.
+- **[Healthcare](https://thinkingforward.ai/healthcare/ambient-scribe/)** — Draft visit notes for physician review. Measure documentation time per visit and after-hours work, with clinician sign-off on every note.
+- **[Energy & Utilities](https://thinkingforward.ai/energy-utilities/generation-pdm/)** — Use vibration and temperature readings to flag early signs of equipment failure. Compare forced outage hours and maintenance cost per MW on similar units.
+- **[Logistics & Supply Chain](https://thinkingforward.ai/logistics-supply-chain/dynamic-routing/)** — Match return loads to available trucks. Track empty miles and cost per tonne-kilometre on comparable routes while meeting delivery windows.
+- **[Professional Services](https://thinkingforward.ai/professional-services/rfp-proposals/)** — Draft bids from approved references. Compare time to submit and win rate for similar tenders, with a partner checking fees and credentials.
+
+### What has Thinking Forward deployed?
 
 For a deployed example, see [AI in software delivery at a UAE financial company](https://thinkingforward.ai/work/uae-financial-services/). Our [Open Labs research on UAE public services](https://thinkingforward.ai/labs/government-services/uae/) shows how AI agents can prepare information for human review. The [research files](https://github.com/thinkingforwardai/uae-business-skills) document the scope and limitations.
 

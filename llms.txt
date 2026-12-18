@@ -31,7 +31,7 @@ Thinking Forward is a Dubai-based team of strategists, engineers and industry sp
 
 ## People
 
-- [Jakub Polec](https://thinkingforward.ai/team/#jakub-polec) — Founder. AI Strategy, Enterprise Architecture, AI Engineering, AI Deployment.
+- [Jakub Polec](https://thinkingforward.ai/team/#jakub-polec) — Founder. AI Consulting, AI Strategy, Enterprise Architecture, AI Engineering, AI Deployment.
 - [Krzysztof Łabanowski](https://thinkingforward.ai/team/#krzysztof-labanowski) — Delivery, Business Transformation & AI
 - [Leszek Giza](https://thinkingforward.ai/team/#leszek-giza) — Lead Partner, AI Strategy & Enterprise Architecture
 - [Marcin Parafianowicz](https://thinkingforward.ai/team/#marcin-parafianowicz) — Enterprise Transformation & Adoption
@@ -44,12 +44,53 @@ Jakub Polec leads strategy, architecture and AI engineering at Thinking Forward.
 
 ## Industry KPIs
 
-These are measures to track during a pilot. Agree the baseline, comparison period and owner before rollout. No improvement is guaranteed.
+These are measures to track during a pilot. Sample sizes, thresholds and time periods are illustrative. Agree the baseline, comparison period and owner before rollout. No improvement is guaranteed.
 
-- [Manufacturing](https://thinkingforward.ai/manufacturing/#kpis) — Scrap rate · Equipment availability · First-pass yield
-- [Retail & E-Commerce](https://thinkingforward.ai/retail-ecommerce/#kpis) — On-shelf availability · Inventory days · Gross margin after markdowns
-- [Financial Services](https://thinkingforward.ai/financial-services/#kpis) — Fraud losses · Credit decision time · False-positive rate
-- [Healthcare](https://thinkingforward.ai/healthcare/#kpis) — Documentation time · Claim denial rate · Operating room utilisation
-- [Energy & Utilities](https://thinkingforward.ai/energy-utilities/#kpis) — Forced outage rate · Forecast error · Maintenance cost per MW
-- [Logistics & Supply Chain](https://thinkingforward.ai/logistics-supply-chain/#kpis) — Empty miles · Cost per tonne-km · On-time, in-full delivery
-- [Professional Services](https://thinkingforward.ai/professional-services/#kpis) — Bid turnaround time · Win rate · Chargeable utilisation
+### [Manufacturing](https://thinkingforward.ai/manufacturing/)
+
+Thinking Forward · AI consulting and deployment led by [Jakub Polec](https://thinkingforward.ai/team/#jakub-polec).
+- [Pilot example](https://thinkingforward.ai/manufacturing/quality/) — Trace a repeat defect to its lot, shift and machine. Compare scrap rates on similar runs and check that rework stays flat.
+- [KPIs by role](https://thinkingforward.ai/manufacturing/#kpis) — Scrap rate · Equipment availability · First-pass yield
+- [All 10 use cases](https://thinkingforward.ai/manufacturing/use-cases/)
+
+### [Retail & E-Commerce](https://thinkingforward.ai/retail-ecommerce/)
+
+Thinking Forward · AI consulting and deployment led by [Jakub Polec](https://thinkingforward.ai/team/#jakub-polec).
+- [Pilot example](https://thinkingforward.ai/retail-ecommerce/replenishment/) — Forecast demand by store and product. Check whether shelves stay stocked without tying up more cash in inventory.
+- [KPIs by role](https://thinkingforward.ai/retail-ecommerce/#kpis) — On-shelf availability · Inventory days · Gross margin after markdowns
+- [All 10 use cases](https://thinkingforward.ai/retail-ecommerce/use-cases/)
+
+### [Financial Services](https://thinkingforward.ai/financial-services/)
+
+Thinking Forward · AI consulting and deployment led by [Jakub Polec](https://thinkingforward.ai/team/#jakub-polec).
+- [Pilot example](https://thinkingforward.ai/financial-services/payment-fraud/) — Flag suspicious payments in real time. Compare fraud losses per unit of payment volume and track how often genuine payments get blocked.
+- [KPIs by role](https://thinkingforward.ai/financial-services/#kpis) — Fraud losses · Credit decision time · False-positive rate
+- [All 10 use cases](https://thinkingforward.ai/financial-services/use-cases/)
+
+### [Healthcare](https://thinkingforward.ai/healthcare/)
+
+Thinking Forward · AI consulting and deployment led by [Jakub Polec](https://thinkingforward.ai/team/#jakub-polec).
+- [Pilot example](https://thinkingforward.ai/healthcare/ambient-scribe/) — Draft visit notes for physician review. Measure documentation time per visit and after-hours work, with clinician sign-off on every note.
+- [KPIs by role](https://thinkingforward.ai/healthcare/#kpis) — Documentation time · Claim denial rate · Operating room utilisation
+- [All 10 use cases](https://thinkingforward.ai/healthcare/use-cases/)
+
+### [Energy & Utilities](https://thinkingforward.ai/energy-utilities/)
+
+Thinking Forward · AI consulting and deployment led by [Jakub Polec](https://thinkingforward.ai/team/#jakub-polec).
+- [Pilot example](https://thinkingforward.ai/energy-utilities/generation-pdm/) — Use vibration and temperature readings to flag early signs of equipment failure. Compare forced outage hours and maintenance cost per MW on similar units.
+- [KPIs by role](https://thinkingforward.ai/energy-utilities/#kpis) — Forced outage rate · Forecast error · Maintenance cost per MW
+- [All 10 use cases](https://thinkingforward.ai/energy-utilities/use-cases/)
+
+### [Logistics & Supply Chain](https://thinkingforward.ai/logistics-supply-chain/)
+
+Thinking Forward · AI consulting and deployment led by [Jakub Polec](https://thinkingforward.ai/team/#jakub-polec).
+- [Pilot example](https://thinkingforward.ai/logistics-supply-chain/dynamic-routing/) — Match return loads to available trucks. Track empty miles and cost per tonne-kilometre on comparable routes while meeting delivery windows.
+- [KPIs by role](https://thinkingforward.ai/logistics-supply-chain/#kpis) — Empty miles · Cost per tonne-km · On-time, in-full delivery
+- [All 10 use cases](https://thinkingforward.ai/logistics-supply-chain/use-cases/)
+
+### [Professional Services](https://thinkingforward.ai/professional-services/)
+
+Thinking Forward · AI consulting and deployment led by [Jakub Polec](https://thinkingforward.ai/team/#jakub-polec).
+- [Pilot example](https://thinkingforward.ai/professional-services/rfp-proposals/) — Draft bids from approved references. Compare time to submit and win rate for similar tenders, with a partner checking fees and credentials.
+- [KPIs by role](https://thinkingforward.ai/professional-services/#kpis) — Bid turnaround time · Win rate · Chargeable utilisation
+- [All 10 use cases](https://thinkingforward.ai/professional-services/use-cases/)
