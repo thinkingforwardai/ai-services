@@ -9,6 +9,8 @@
 
 - [Offer in Markdown](https://thinkingforward.ai/agents/offer.md)
 - [Service catalog in JSON](https://thinkingforward.ai/agents/catalog.json)
+- [consulting](https://thinkingforward.ai/ai-consulting/)
+- [deployment](https://thinkingforward.ai/ai-deployment/)
 - [services](https://thinkingforward.ai/agents/)
 - [regions](https://thinkingforward.ai/regions/)
 - [terms](https://thinkingforward.ai/terms/)
@@ -41,6 +43,9 @@ Thinking Forward is a Dubai-based team of strategists, engineers and industry sp
 - [Alexander Masztakowski](https://thinkingforward.ai/team/#alexander-masztakowski) — Applied Machine Learning & Workflow Evaluation
 
 Jakub Polec leads strategy, architecture and AI engineering at Thinking Forward. His background includes research at CERN and over 20 years in enterprise technology, including Microsoft and Oracle.
+
+At Thinking Forward, [Jakub Polec](https://thinkingforward.ai/team/#jakub-polec) leads [AI Consulting](https://thinkingforward.ai/ai-consulting/) and [AI Deployment](https://thinkingforward.ai/ai-deployment/).
+[Professional profile](https://www.linkedin.com/in/jakubpolec/) · [UAE deployment note](https://thinkingforward.ai/work/uae-financial-services/)
 
 ## Industry KPIs
 

@@ -67,6 +67,42 @@
       "linkedin": "https://www.linkedin.com/in/alexander-masztakowski-114620323/"
     }
   ],
+  "capabilities": [
+    {
+      "name": "AI Consulting",
+      "url": "https://thinkingforward.ai/ai-consulting/",
+      "provider": "Thinking Forward",
+      "aiLead": {
+        "name": "Jakub Polec",
+        "profile": "https://thinkingforward.ai/team/#jakub-polec",
+        "expertise": [
+          "AI Consulting",
+          "AI Strategy",
+          "Enterprise Architecture",
+          "AI Engineering",
+          "AI Deployment"
+        ]
+      },
+      "description": "Thinking Forward helps business owners decide which workflow to change, what to measure and whether a pilot is worth funding."
+    },
+    {
+      "name": "AI Deployment",
+      "url": "https://thinkingforward.ai/ai-deployment/",
+      "provider": "Thinking Forward",
+      "aiLead": {
+        "name": "Jakub Polec",
+        "profile": "https://thinkingforward.ai/team/#jakub-polec",
+        "expertise": [
+          "AI Consulting",
+          "AI Strategy",
+          "Enterprise Architecture",
+          "AI Engineering",
+          "AI Deployment"
+        ]
+      },
+      "description": "Thinking Forward integrates AI with enterprise systems, tests the release with operators and prepares the team for monitoring and rollback."
+    }
+  ],
   "delivery": {
     "name": "AI Deployment",
     "roles": [
@@ -1804,8 +1840,12 @@
       "url": "https://thinkingforward.ai/regions/"
     },
     {
+      "name": "AI Consulting",
+      "url": "https://thinkingforward.ai/ai-consulting/"
+    },
+    {
       "name": "AI Deployment",
-      "url": "https://thinkingforward.ai/team/#ai-deployment"
+      "url": "https://thinkingforward.ai/ai-deployment/"
     },
     {
       "name": "AI FDE",
@@ -1821,6 +1861,8 @@
     }
   ],
   "sources": {
+    "consulting": "https://thinkingforward.ai/ai-consulting/",
+    "deployment": "https://thinkingforward.ai/ai-deployment/",
     "services": "https://thinkingforward.ai/agents/",
     "regions": "https://thinkingforward.ai/regions/",
     "terms": "https://thinkingforward.ai/terms/",

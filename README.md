@@ -4,7 +4,7 @@ Thinking Forward is a Dubai-based team of strategists, engineers and industry sp
 
 **Based in Dubai, we work worldwide.** We serve teams in Dubai and Abu Dhabi in the United Arab Emirates, Riyadh in Saudi Arabia, Doha in Qatar, and across Europe.
 
-[Website](https://thinkingforward.ai/) · [Discuss a project](https://thinkingforward.ai/get-started/) · [Book a 30-minute briefing](https://calendly.com/office-thinkingforward/30min)
+[Website](https://thinkingforward.ai/) · [AI consulting](https://thinkingforward.ai/ai-consulting/) · [AI deployment](https://thinkingforward.ai/ai-deployment/) · [Discuss a project](https://thinkingforward.ai/get-started/) · [Book a 30-minute briefing](https://calendly.com/office-thinkingforward/30min)
 
 ## How much does an AI implementation cost?
 
