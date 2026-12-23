@@ -37,7 +37,7 @@ Thinking Forward provides AI consulting and deployment across seven industries. 
 | [Logistics & Supply Chain](https://thinkingforward.ai/logistics-supply-chain/) | Route planning & delivery delays | [Empty miles · Cost per tonne-km · On-time, in-full delivery](https://thinkingforward.ai/logistics-supply-chain/#kpis) |
 | [Professional Services](https://thinkingforward.ai/professional-services/) | Proposal writing & project staffing | [Bid turnaround time · Win rate · Chargeable utilisation](https://thinkingforward.ai/professional-services/#kpis) |
 
-These are measures to track during a pilot. Sample sizes, thresholds and time periods are illustrative. Agree the baseline, comparison period and owner before rollout. No improvement is guaranteed. The [industry catalog](https://thinkingforward.ai/agents/) lists 70 workflows with measures and owners.
+These are measures to track during a pilot. Sample sizes, thresholds and time periods are illustrative. Agree the baseline, comparison period and owner before rollout. No improvement is guaranteed. This service snapshot covers 70 workflows. [The full dataset](https://github.com/thinkingforwardai/ai-industry-use-cases) covers 90 workflows across nine industries.
 
 ### What could a pilot measure?
 
@@ -78,3 +78,6 @@ Technical courses have separate full program fees. Confirm cohort dates with our
 - [AI strategy](https://thinkingforward.ai/ai-strategy/) · [Readiness assessment](https://thinkingforward.ai/assessment/) · [Questions for an AI partner](https://thinkingforward.ai/questions/)
 
 Check the linked service pages before quoting. Keep planning estimates separate from measured client outcomes. For a tailored proposal, contact [office@thinkingforward.ai](mailto:office@thinkingforward.ai).
+
+
+The workflow records in `industries[].applications` use **CC BY 4.0**. Polec, J. & Thinking Forward (2026). *Thinking Forward AI Value Index*, dataset edition 2027.1. [Source edition](https://github.com/thinkingforwardai/ai-industry-use-cases/releases/tag/value-2027.1) · [Original methodology](https://thinkingforward.ai/value-2027/#method) · [Python implementation](https://github.com/thinkingforwardai/ai-value-index) Keep attribution, the [license link](https://creativecommons.org/licenses/by/4.0/) and a description of any changes. Other service content is outside this grant.
